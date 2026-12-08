@@ -454,9 +454,8 @@ Greedy Algorithms       ███████████
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=abhijeetnayak344&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&border_radius=15"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhijeetnayak344&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=15"/>
+<img src="https://vercel.app" height="170"/>
+<img src="https://vercel.app" height="170"/>
 
 </div>
 
